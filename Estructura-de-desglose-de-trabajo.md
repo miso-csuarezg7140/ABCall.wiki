@@ -1,6 +1,5 @@
 ## EDT en formato árbol
-![EDT-ABCall](https://github.com/user-attachments/assets/41946ea6-907f-427b-8dcc-c95df1d50ac0)
-
+![image](https://github.com/user-attachments/assets/7659abe7-a85d-4920-aba6-b4311e7a8ea8)
 
 ## EDT en formato tabular
 <table>
