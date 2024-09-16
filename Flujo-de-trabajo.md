@@ -27,9 +27,8 @@ Nombre rama | Propósito
 
 ***
 * ### Flujo (GitFlow)
-![image](https://github.com/user-attachments/assets/00efaca3-d8df-457d-ba20-c3a7f1801d08)
+![image](https://github.com/user-attachments/assets/75643f7c-8b51-4cea-93b4-faba7f7660c7)
 
- 
 ***
 * ### Acuerdos
 
