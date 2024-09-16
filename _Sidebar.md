@@ -6,7 +6,7 @@
 ### 2. Generalidades del proyecto
 #### Semana 1
 * [[Enunciado del proyecto|Enunciado-del-proyecto]]
-* [[Mapa de historias de usuario|Mapa-de-historias-de-usuarios]]
+* [[Mapa de historias de usuario|Mapa-de-historias-de-usuario]]
 * [[Acta de constitución|https://uniandes-my.sharepoint.com/:b:/g/personal/f_payan_uniandes_edu_co/EbxtSCctc2xCsw17X7jZhlwBd6wLZdsjovG8oNl1B2kHEQ?e=wjaeTT]]
 * [[Tablero del proyecto|https://github.com/users/fanpay/projects/5/views/1]]
 * [[Escenarios de calidad|https://github.com/fanpay/ABCall/wiki/Escenarios-de-calidad]]
@@ -16,7 +16,7 @@
 
 ***
 #### Semana 2
-* [[EDT (Estructura del Desglose del Trabajo)|EDT-‐-Estructura-del-Desglose-del-Trabajo]]
+* [[EDT (Estructura del Desglose del Trabajo)|Estructura-de-desglose-de-trabajo]]
 * [[Documento del proyecto - Entrega 2 - 18/08/2024| https://uniandes-my.sharepoint.com/:w:/g/personal/f_payan_uniandes_edu_co/EecgJ6M7tXBBnoRonPccKMoBZDd1y99lcNJIndhJPSh0Fg?e=0m6EG3 ]]
 * [[Video entrega 2 - 18/08/2024|https://uniandes.voicethread.com/myvoice/thread/28632524/162371979]]
 
