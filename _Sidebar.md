@@ -36,6 +36,11 @@
 * [[Video entrega 4 - 1/09/2024|https://uniandes.voicethread.com/myvoice/thread/28905702/163082595]]
 
 ***
+#### Semana 5
+* [[Documento del proyecto - Entrega 6 |https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/Efx4AfLLszlGgXLgQEo0gHkB127OJDBxdlGKuRm43SY-uQ?e=WvIMMa]]
+* [[Video entrega 5 - 15/09/2024 |https://uniandes.voicethread.com/myvoice/thread/28957375/163295379]]
+
+***
 #### Semana 6
 * [[Prototipo web|Prototipo-web]]
 * [[Prototipo mobile|Prototipo-mobile]]
