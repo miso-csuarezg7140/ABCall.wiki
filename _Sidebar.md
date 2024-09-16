@@ -36,14 +36,8 @@
 * [[Video entrega 4 - 1/09/2024|https://uniandes.voicethread.com/myvoice/thread/28905702/163082595]]
 
 ***
-#### Semana 5
-* [[Documento del proyecto - Entrega 5 | ]]
-* [[Video entrega 5 - 08/09/2024 | ]]
-
-
-***
 #### Semana 6
-* [[Prototipo desktop|prototipo-desktop]]
-* [[Prototipo mobile|prototipo-mobile]]
+* [[Prototipo desktop|Prototipo-desktop]]
+* [[Prototipo mobile|Prototipo-mobile]]
 * [[Documento del proyecto - Entrega 6 |  ]]
 * [[Video entrega 6 - 15/09/2024 | ]]
