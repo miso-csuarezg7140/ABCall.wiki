@@ -1,123 +1,82 @@
-## Propuesta # 1 de experimento de arquitectura para ABCall: 
-### 1. Título del experimento: 
-Validación de la seguridad y la confidencialidad en la gestión de datos de incidentes en ABCall
 
-----
+![Vista funcional](https://github.com/user-attachments/assets/69be2f4d-d9f8-479f-a273-e92dde95c173)
+###### Vista funcional (estilo microservicios) planteada y enfocada para este experimento 
+***
 
-### 2. Propósito del experimento:
-El propósito de este experimento es validar las tácticas de arquitectura relacionadas con la seguridad y confidencialidad de los datos en el sistema de gestión de incidentes de ABCall. Se busca comprobar que el diseño propuesto puede proteger adecuadamente la información sensible de los usuarios, asegurando que solo los roles autorizados pueden acceder y manipular datos críticos, y que la información se transmite de manera segura y encriptada.
 
-----
+Titulo del experimento | Evaluación de integridad y confidencialidad en la generación de reportes
+-- | --
+Propósito del experimento | Verificar el funcionamiento en la generación de reportería en el microservicio **Gestión de dashboard y reportería** Enfocado en la integridad de los datos generados desde el sistema comparado a los que son expuestos en un archivo (hoja de cálculo) y la confidencialidad asociada al mismo archivo generado.
+Resultados esperados | Se espera que el sistema pueda consultar incidentes en menos de 2 segundos en condiciones normales y retornar hasta 1000 incidentes en menos de 5 segundos. También se espera que el uso de “caching” reduzca la latencia en la consulta de incidentes sin comprometer la integridad de los datos.
+Recursos requeridos | Lenguajes de Programación:  Python para el desarrollo de microservicios y aplicaciones. Librerías:  Flask para microservicios. Flask-Caching para caching. Herramientas:  Postman Flow/JMeter para pruebas de carga y rendimiento. Postman para pruebas de API. Plataforma de Despliegue:  Docker desktop y Kubernetes para orquestación de contenedores. Base de datos:  PostgreSQL para el almacenamiento de información
+Elementos de arquitectura involucrados | Componentes Involucrados: Microservicio de Gestión de Incidentes: Maneja el registro y la consulta de incidentes. Flask-Caching: Maneja el caché para almacenar temporalmente datos de consultas frecuentes y mejorar el tiempo de respuesta. API Gateway: Administra la entrada de solicitudes y las distribuye a los microservicios correspondientes. Load-Balancer: Me permite balancear la carga de procesamiento de solicitudes hacia el “backend“ de manera dinámica Puntos de Sensibilidad: Latencia: Se monitoreará la latencia en la consulta de incidentes. Se considerará un punto de sensibilidad crítico si el tiempo de respuesta supera los 5 segundos en la consulta de incidentes, especialmente bajo condiciones de alta carga. Escalabilidad: Capacidad del sistema para manejar hasta 1000 incidentes concurrentes. Se evaluará la respuesta del sistema bajo carga para asegurarse de que mantiene un rendimiento óptimo sin caídas. Integridad de Datos: Se vigilará la integridad de los datos cuando se implementa “caching”. Los datos deben permanecer consistentes y actualizados, sin servir respuestas desactualizadas a los usuarios.
+Esfuerzo estimado | Duración:  Dos semanas. Distribución de Esfuerzo: Cada miembro del equipo dedicará 6 horas por semana al experimento, distribuidas entre el estudio de la tecnología, desarrollo, experimentación y documentación. Total por Integrante:  12 horas. Horas Persona Totales:  48 horas distribuidas entre los miembros del equipo.
 
-### 3. Resultados esperados:
-* Validación de que el sistema protege los datos sensibles durante su transmisión y almacenamiento.
-* Comprobación de que solo los usuarios autorizados pueden acceder a la información confidencial.
-* Verificación de que los datos de incidentes y reportes no son alterados ni interceptados durante su transferencia entre componentes del sistema.
 
-----
 
-### 4. Recursos requeridos:
-#### 4.1 Elementos de software:
-* Python 3.8 o superior: Lenguaje de programación principal para el backend.
-* Flask Framework: Micro framework web para manejar las solicitudes HTTP en el backend.
-* SQLAlchemy: ORM para la interacción con la base de datos PostgreSQL.
-* PostgreSQL: Motor de base de datos para almacenar y gestionar los datos de la aplicación.
-* Angular: Framework para desarrollar la interfaz de usuario (frontend) de la plataforma web, facilitando la interacción con los usuarios y la visualización de tableros de control e indicadores.
-* Kotlin: Lenguaje de programación para el desarrollo de la aplicación móvil en Android.
 
-#### 4.2 Elementos de cloud computing:
-* Google Cloud Platform (GCP): Nube pública utilizada para el despliegue de la infraestructura computacional, incluyendo servicios de backend, bases de datos y frontend.
-* Docker: Sistema operativo para contenedores, que facilita el empaquetado, despliegue y escalabilidad de las aplicaciones en la nube.
+### Hipótesis de diseño
 
-----
 
-### 5. Elementos de arquitectura involucrados:
-|Elementos de arquitectura | Punto de sensibilidad |
-|------------------------- | --------------------- |
-|Microservicio de Gestión de Incidentes | Seguridad en el acceso y manipulación de datos sensibles |
-|API Gateway | Encriptación de datos en tránsito|
-|Base de Datos PostgreSQL | Confidencialidad y encriptación de datos en reposo |
-|Autenticación y Autorización | Control de acceso basado en roles (RBAC) |
+Punto de sensibilidad 
 
-----
+- Consistencia de Datos:  Se debe garantizar que los datos servidos por el sistema, incluso cuando se implementa “caching”, sigan siendo consistentes y actualizados en tiempo real, especialmente en un entorno donde las operaciones de escritura pueden modificar el estado rápidamente. 
+- Rendimiento bajo Carga Alta:  Evaluar cómo la arquitectura maneja la latencia y la integridad de los datos bajo cargas extremas, específicamente cuando se procesan hasta 1000 incidentes concurrentes.
 
-### 6. Esfuerzo estimado en horas (Distribución de actividades):
-* Diseño y configuración del experimento: 8 horas
-* Implementación de medidas de seguridad (Cifrado, RBAC): 12 horas
-* Despliegue en Google Cloud Platform: 8 horas
-* Ejecución del experimento: 8 horas
-* Análisis de resultados y documentación: 8 horas
+Historia de arquitectura asociada 
+- HA003: Consultar estado de un incidente desde la aplicación web. 
+- HA004: Consultar estado de un incidente desde la aplicación móvil.
 
-**Total:** 44 horas
+Nivel de incertidumbre 
+- Alto.  Existen riesgos significativos en cuanto a la integridad de los datos y la latencia bajo condiciones de alta carga, especialmente al utilizar “caching”.
 
-----
 
-### 7. Hipótesis de diseño:
-| Punto de sensibilidad | Historia de arquitectura asociada | Nivel de incertidumbre |
-| -- | -- | -- |
-| Seguridad en el acceso y manipulación de datos | HA010, HA011, HA012 | Medio |
-| Confidencialidad de datos en tránsito y en reposo | HA013, HA014, HA015 | Alto |
+Estilos de Arquitectura asociados al experimento | Análisis (Atributos de calidad que favorece y desfavorece)
+-- | --
+Microservicios | Atributos de calidad favorecidos: Escalabilidad:  Permite manejar grandes volúmenes de solicitudes distribuyendo la carga entre múltiples servicios. Mantenibilidad:  Facilita el mantenimiento y actualización de componentes específicos sin afectar el sistema completo. Atributos de calidad desfavorecidos: Facilidad de Integración:  La integración de múltiples microservicios puede ser compleja, especialmente al manejar la comunicación entre ellos. Consistencia Eventual:  El manejo independiente de datos en microservicios puede llevar a inconsistencias temporales.
 
-----
 
-### 8. Estilos de arquitectura asociados al experimento:
-El experimento utiliza un estilo de arquitectura orientado a servicios con un fuerte enfoque en la seguridad en capas. Este enfoque es ideal para proteger la información sensible a través de múltiples niveles de defensa, asegurando que tanto la transmisión como el almacenamiento de datos se realicen de manera segura.
 
-----
+Tácticas de Arquitectura asociadas al experimento | Descripción
+-- | --
+Expiración de caché (Cache Expiration) | Define un tiempo de vida para los datos en caché después del cual se consideran obsoletos y deben ser refrescados. Se implementa “Flask-Caching” para almacenar temporalmente datos de consultas de incidentes, mejorando el tiempo de respuesta y reduciendo la carga en los servicios de backend.
+APIGateway | Usa un punto de entrada único para gestionar las solicitudes a múltiples microservicios, proporcionando funciones como balanceo de carga y autenticación
+Balanceo de carga dinámico (Dynamic Load Balancing) | Ajusta dinámicamente la distribución de carga en función de métricas en tiempo real como el uso de CPU o la latencia.
 
-### 9. Análisis del estilo seleccionado:
-| Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
-| -- | -- |
-| Seguridad <br> Confidencialidad <br> Integridad | Complejidad de implementación <br> Latencia (debido al cifrado y control de acceso) |
 
-----
+![Vista de información](https://github.com/user-attachments/assets/3a7a7f7f-7baf-4e04-90b7-793b7bbd7978)
+###### Vista de información (estilo microservicios) planteada y enfocada para este experimento 
 
-### 10. Tácticas de arquitectura asociadas al experimento:
-| Táctica de Arquitectura | Descripción |
-| -- | -- |
-| Encriptación de datos en tránsito y reposo | Cifra los datos tanto cuando se están moviendo entre componentes como cuando están almacenados. |
-| Control de Acceso Basado en Roles (RBAC) | Implementa controles estrictos de acceso que permiten solo a los usuarios autorizados acceder y manipular datos. |
-| Autenticación Multifactor (MFA) | Agrega una capa adicional de seguridad al requerir más de un método de autenticación para acceder al sistema. |
-| Auditoría de seguridad | Registra todas las acciones realizadas en el sistema para detectar y responder a posibles incidentes de seguridad. |
+![Vista de despliegue](https://github.com/user-attachments/assets/bfcd0e8e-22a5-43af-aa1c-69107ff738c6)
+###### Vista de despliegue (estilo microservicios) planteado y enfocada para este experimento
 
-----
 
-### 11. Listado de componentes (Microservicios) involucrados en el experimento:
-| Microservicio | Propósito y comportamiento esperado | Tecnología asociada |
-| -- | -- | -- |
-| Gestor de Incidentes | Gestionar el registro y actualización de incidentes con medidas de seguridad reforzadas. | Flask <br> SQLAlchemy <br> PostgreSQL |
-| Autenticación y Autorización | Controlar el acceso de los usuarios a las funciones y datos del sistema. | Flask <br> Google Cloud IAM |
-| API Gateway | Gestionar y asegurar las solicitudes entre los microservicios con encriptación de extremo a extremo. | Flask <br> Google Cloud Security |
 
-----
+### Listado de componentes (Microservicios) involucrados en el experimento
 
-### 12. Listado de conectores involucrados en el experimento:
-| Conector | Comportamiento deseado en el experimento | Tecnología asociada |
-| -- | -- | -- |
-| API REST | Asegurar la comunicación entre microservicios utilizando HTTPS con TLS para encriptar los datos en tránsito. | Flask <br> Google Cloud Security |
-| Secure Database Connector (ORM) | Asegurar la conexión a la base de datos con cifrado de datos en reposo. | SQLAlchemy <br> PostgreSQL |
-| Mensaje en Cola | Implementar colas seguras para la comunicación asincrónica entre microservicios. | Google Pub/Sub |
 
-----
+Componente | Descripción
+-- | --
+Gestión de Incidentes | Maneja el registro y seguimiento de incidentes registrados por los usuarios | Flask, Python, Flask-Caching
 
-### 13. Tecnología asociada con el experimento:
-| Tecnología asociada con el experimento | Descripción |
-| -- | -- |
-| Python 3.8+ | Lenguaje principal para desarrollar los microservicios del backend. |
-| Flask Framework | Framework ligero para construir APIs RESTful que gestionan los incidentes con medidas de seguridad. |
-| SQLAlchemy | ORM utilizado para la interacción segura con la base de datos PostgreSQL. |
-| PostgreSQL | Base de datos SQL configurada para cifrado de datos en reposo. |
-| Angular | Framework para desarrollar la interfaz de usuario (frontend) de la plataforma web. |
-| Google Cloud Platform (GCP) | Plataforma en la nube utilizada para el despliegue y seguridad de la infraestructura del proyecto. |
-| Docker | Contenedores para garantizar que los microservicios se ejecuten en entornos consistentes y aislados. |
 
-----
 
-### 14. Distribución de actividades por integrante:
-| Integrante | Actividad | Esfuerzo Asociado (Horas) |
-| -- | -- | -- |
-| Desarrollador Backend | Implementación de medidas de seguridad en el Gestor de Incidentes y Autenticación | 16 horas |
-| Ingeniero DevOps | Despliegue seguro en Google Cloud Platform <br> Configuración de Docker <br> Medidas de seguridad en GCP | 14 horas |
-| Especialista en Seguridad | Implementación de encriptación <br> Control de Acceso Basado en Roles - RBAC <br> Auditoría de seguridad | 16 horas |
-| Analista QA | Ejecución de pruebas de seguridad <br> validación de resultados <br> reporte de incidentes de seguridad | 8 horas |
-| Arquitecto de Soluciones | Diseño de arquitectura de seguridad <br> Supervisión general del experimento | 8 horas |
+
+### Listado de conectores involucrados en el experimento
+
+
+Conector | Comportamiento deseado en el experimento | Tecnología Asociada
+-- | -- | -- |
+Síncrono | Comunicación directa entre API Gateway y microservicios, asegurando rápida respuesta | HTTP, REST
+
+
+
+Tecnología asociada con el  experimento (Desarrollo, infraestructura, almacenamiento) | Justificación
+-- | --
+Lenguajes de programación | Python
+Plataforma de despliegue | Docker, Kubernetes
+Bases de datos | PostgreSQL
+Herramientas de análisis | Postman Flow y JMeter para pruebas de carga y rendimiento
+Librerías | Requests Flask Marshmallow-SQLAlchemy Flask-SQLAlchemy Flask-Caching Flask-CORS Flask-RESTful
+Frameworks de desarrollo | Flask
+
