@@ -1,6 +1,6 @@
 # PROYECTO FINAL
 
-![image](https://github.com/user-attachments/assets/c28d7e62-3fcd-4d0d-9b58-c5def624f6e6)
+![logo-uniandes](https://github.com/user-attachments/assets/47ff2f28-7290-41ff-ab2d-4b16557ef065)
 
 
 ## Maestría en Ingeniería de Software
