@@ -39,5 +39,5 @@
 #### Semana 6
 * [[Prototipo web|Prototipo-web]]
 * [[Prototipo mobile|Prototipo-mobile]]
-* [[Documento del proyecto - Entrega 6 |  ]]
+* [[Documento del proyecto - Entrega 6 |https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/EXB5kfRwVAlIvCcsRDZq2YcBvfoKmwqVK_gBHFBvguDhdw?e=u2kW3w]]
 * [[Video entrega 6 - 15/09/2024 | ]]
