@@ -37,7 +37,7 @@
 
 ***
 #### Semana 6
-* [[Prototipo desktop|Prototipo-desktop]]
+* [[Prototipo web|Prototipo-web]]
 * [[Prototipo mobile|Prototipo-mobile]]
 * [[Documento del proyecto - Entrega 6 |  ]]
 * [[Video entrega 6 - 15/09/2024 | ]]
