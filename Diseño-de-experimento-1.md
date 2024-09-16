@@ -28,12 +28,7 @@ Nivel de incertidumbre
 
 Estilos de Arquitectura asociados al experimento | Análisis (Atributos de calidad que favorece y desfavorece)
 -- | --
-Microservicios | • **Atributos de calidad favorecidos:**
-o **Escalabilidad:** Permite manejar grandes volúmenes de solicitudes distribuyendo la carga entre múltiples servicios.
-o **Mantenibilidad:** Facilita el mantenimiento y actualización de componentes específicos sin afectar el sistema completo.
-• **Atributos de calidad desfavorecidos:**
-o **Facilidad de Integración:** La integración de múltiples microservicios puede ser compleja, especialmente al manejar la comunicación entre ellos.
-o **Consistencia Eventual:** El manejo independiente de datos en microservicios puede llevar a inconsistencias temporales.
+Microservicios | • **Atributos de calidad favorecidos:** o **Escalabilidad:** Permite manejar grandes volúmenes de solicitudes distribuyendo la carga entre múltiples servicios. o **Mantenibilidad:** Facilita el mantenimiento y actualización de componentes específicos sin afectar el sistema completo. • **Atributos de calidad desfavorecidos:** o **Facilidad de Integración:** La integración de múltiples microservicios puede ser compleja, especialmente al manejar la comunicación entre ellos. o **Consistencia Eventual:** El manejo independiente de datos en microservicios puede llevar a inconsistencias temporales.
 
 
 
@@ -43,7 +38,6 @@ APIGateway | Usa un punto de entrada único para gestionar las solicitudes a mú
 Balanceo de carga dinámico (Dynamic Load Balancing) | Ajusta dinámicamente la distribución de carga en función de métricas en tiempo real como el uso de CPU o la latencia.
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
-
 
 Componente | Descripción
 -- | --
