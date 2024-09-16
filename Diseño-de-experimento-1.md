@@ -9,9 +9,9 @@ Titulo del experimento | Evaluación de integridad y confidencialidad en la gene
 Propósito del experimento | Verificar el funcionamiento en la generación de reportería en el microservicio **Gestión de dashboard y reportería** Enfocado en la integridad de los datos generados desde el sistema comparado a los que son expuestos en un archivo (hoja de cálculo) y la confidencialidad asociada al mismo archivo generado.
 Resultados esperados | Se espera que el sistema generé un reporte en formato de hoja de cálculo con la información solicitada, esta debe coincidir con la consultada en la base de datos. El archivo debe estar en una carpeta comprimida con una contraseña y solo el usuario que solicito el reporte sea quien conozca la clave para descomprimir la carpeta.
 Recursos requeridos | **Lenguajes de Programación:** Python para el desarrollo de microservicios y aplicaciones. **Librerías:**
-• Flask para microservicios.
-• Openpyxl para la generación de hojas de cálculo.
-• Pyzipper para la generación de carpetas comprimidas. **Herramientas:** Postman Collection para pruebas de API. **Plataforma de Despliegue:** Docker y Cloud Run.
+Flask para microservicios.
+Openpyxl para la generación de hojas de cálculo.
+Pyzipper para la generación de carpetas comprimidas. **Herramientas:** Postman Collection para pruebas de API. **Plataforma de Despliegue:** Docker y Cloud Run.
 Elementos de arquitectura involucrados | **Componentes Involucrados:**
 • **Microservicio de Gestión de dashboard y reportería:** Maneja el registro y la consulta de incidentes.
 o Uso de **Openpyxl** para la generación de hojas de cálculo y **Pyzipper** para la generación de carpetas comprimidas.
