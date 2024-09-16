@@ -1,6 +1,5 @@
 
-![Screenshot 2024-08-30 at 17 47 04](https://github.com/user-attachments/assets/9b6a8925-6628-4b26-b7b7-7ecac998fe0b)
-
+![Vista funcional](https://github.com/user-attachments/assets/ff88600a-0f9b-4ef0-b2ff-dad8f8756bf9)
 ###### Vista funcional (estilo microservicios) planteada y enfocada para este experimento 
 
 ***
@@ -46,10 +45,10 @@ APIGateway | Usa un punto de entrada único para gestionar las solicitudes a mú
 Balanceo de carga dinámico (Dynamic Load Balancing) | Ajusta dinámicamente la distribución de carga en función de métricas en tiempo real como el uso de CPU o la latencia.
 
 
-![Screenshot 2024-08-30 at 17 39 08](https://github.com/user-attachments/assets/28235bc9-46d1-4b58-8e7c-f97e77448e7a)
+![Vista de información](https://github.com/user-attachments/assets/3a7a7f7f-7baf-4e04-90b7-793b7bbd7978)
 ###### Vista de información (estilo microservicios) planteada y enfocada para este experimento 
 
-![Screenshot 2024-08-30 at 17 47 42](https://github.com/user-attachments/assets/0fd0c11f-edfa-43ec-a387-99e4bd7f5b25)
+![Vista de despliegue](https://github.com/user-attachments/assets/bfcd0e8e-22a5-43af-aa1c-69107ff738c6)
 ###### Vista de despliegue (estilo microservicios) planteado y enfocada para este experimento
 
 
