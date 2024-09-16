@@ -1,0 +1,14 @@
+| ID    | Atributo de calidad      | Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de la respuesta |
+|-------|--------------------------|--------|----------|-----------|----------|-----------|------------------------|
+| EC001 | Latencia                 | Usuario | Radicar una solicitud | Sistema | En operació normal | Solicitud radicada en el sistema | En menos de 2 segundos |
+| EC002 | Latencia                 | Usuario | Consultar el estado de una solicitud | Sistema | En operación normal | Se retornan los datos relacionados con la solicitud | En menos de 2 segundos |
+| EC003 | Escalabilidad            | Usuario | Llamar a ABCall | Sistema | En condiciones excepcionales (ej. temporadas del año)  | Las llamadas de los usuarios son atendidas | Atender 500 llamadas por minuto |
+| EC004 | Escalabilidad            | Usuario | Crear incidentes en el sistema | Sistema | En operación normal | Incidentes atendidos correctamente | Atender 1000 incidentes de manera simultánea |
+| EC005 | Disponibilidad           | Usuario | Crear una PQRS en el sistema | Sistema | En operación normal | Recibir, procesar y responder a las PQRS creadas | 99.95% de disponibilidad en el año   |
+| EC006 | Disponibilidad           | Director de TI | Monitorizar el sistema | Sistema | En operación normal | Todos los canales de comunicación se encuentran disponibles | 99.95% de disponibilidad en el año |
+| EC007 | Confidencialidad         | Agente | Registrar los datos de los solicitudes | Sistema | En operación normal | Solo los agentes autenticados tienen acceso a realizar operaciones de registro en el sistema | El 100% de las veces |
+| EC008 | Confidencialidad         | Cliente | Consultar los reportes generados por el sistema | Sistema | En operación normal | Los reportes serán accedidos solo por los clientes que tengan permiso para ello | El 100% de las veces |
+| EC009 | Integridad               | Director de TI | Envió de datos entre módulos externos e internos | Sistema | En operación normal | Los datos enviados entre módulos son originales | El 100% de las veces |
+| EC010 | Integridad               | Director de TI | Almacenar el material audiovisual de la prestación del servicio | Sistema | En operación normal | El material audiovisual se almacena en el sistema sin sufrir ninguna alteración | El 100% de las veces |
+| EC011 | Facilidad de integración | Director de TI | Integrar el sistema a diversas APIs REST/GraphQL externas | Sistema | En operación normal | Los sistemas y datos se integran correctamente | En todo momento |
+| EC012 | Facilidad de integración | Director de TI | Recibir datos de usuarios de las APIs externas de clientes | Sistema | En operación normal | El sistema recibe e integra correctamente la información de los usuarios  | En todo momento |
