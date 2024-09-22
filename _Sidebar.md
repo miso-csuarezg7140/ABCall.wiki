@@ -49,5 +49,5 @@
 
 ***
 #### Semana 7
-* [[Prototipo de navegación del producto Versión desktop | https://app.uizard.io/p/07973b1]]
-* [[Prototipo de navegación del producto Versión mobile| https://app.uizard.io/p/62ae54082]]
+* [[Prototipo de navegación del producto Versión desktop | https://app.uizard.io/p/07973b12]]
+* [[Prototipo de navegación del producto Versión mobile| https://app.uizard.io/p/62ae5408]]
