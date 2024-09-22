@@ -46,3 +46,8 @@
 * [[Prototipo mobile|Prototipo-mobile]]
 * [[Documento del proyecto - Entrega 6 |https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/EXB5kfRwVAlIvCcsRDZq2YcBvfoKmwqVK_gBHFBvguDhdw?e=u2kW3w]]
 * [[Video entrega 6 - 15/09/2024 |https://uniandes.voicethread.com/myvoice/thread/29016554/163580052]]
+
+***
+#### Semana 7
+* [[Prototipo de navegación del producto Versión desktop | https://app.uizard.io/p/07973b1]]
+* [[Prototipo de navegación del producto Versión mobile| https://app.uizard.io/p/62ae54082]]
