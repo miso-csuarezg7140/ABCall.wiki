@@ -50,3 +50,5 @@
 #### Semana 7
 * [[Prototipo de navegación del producto Versión web | Prototipo-web]]
 * [[Prototipo de navegación del producto Versión mobile| Prototipo-mobile]]
+* [[Documento del proyecto - Entrega 7 | ]]
+* [[Video entrega 7 - 22/09/2024 | ]]
