@@ -1,4 +1,4 @@
-## ## Ver [prototipo de navegación]( https://app.uizard.io/p/07973b12) del producto
+Ver [prototipo de navegación]( https://app.uizard.io/p/07973b12) del producto
 
 ### 1. Inicio de sesión
 ![1-Login](https://github.com/user-attachments/assets/c7f74253-b617-4a05-93bc-56b38710726f)
