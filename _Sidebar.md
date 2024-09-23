@@ -28,7 +28,7 @@
 
 ***
 #### Semana 4
-* [[Historias de usuario|Historias-de-Usuario-para-ABCall]]
+* [[Historias de usuario priorizadas|Historias-de-Usuario-para-ABCall]]
 * [[Propuesta experimento de arquitectura # 1|Diseño-de-experimento-1]]
 * [[Propuesta experimento de arquitectura # 2|Diseño-de-experimento-2]]
 [[Documento del proyecto - Entrega 3 - 1/09/2024|https://uniandes-my.sharepoint.com/:b:/g/personal/f_payan_uniandes_edu_co/EUs6GjOPZkhJrGXyjBmugN4BCn11U1Saf1AE7X_yRqiCgg?e=pJMVHp]]
