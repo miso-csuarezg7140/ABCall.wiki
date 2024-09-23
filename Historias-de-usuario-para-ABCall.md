@@ -38,6 +38,33 @@ HU022 | Iniciar sesión | Como usuario web, quiero iniciar sesión en la aplicac
 HU023 | Cerrar sesión | Como usuario móvil, quiero cerrar sesión en la aplicación fácilmente, para asegurarme de que mi cuenta esté protegida cuando no la estoy usando. | Usuario final | 2
 HU024 | Consultar FAQ | Como usuario móvil, quiero consultar una sección de preguntas frecuentes (FAQ) para encontrar respuestas rápidas a mis dudas comunes, sin necesidad de contactar al soporte, para resolver mis problemas de manera inmediata. | Usuario final | 3
 
-Total Móvil: 52 PHUs
+Total Móvil: 47 PHUs
 
-Total PHUs: 141 PHUs
+Total PHUs: 136 PHUs
+---
+## HUs comprometidas
+
+Código | Nombre | Prioridad | PHUs | Tipo | Comprometida
+--|--|--|--|--|--
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+HU001 | Registro de clientes | Alta | 8 | Web | X
+
+## Opcionales (nice to have)
+
+Código | Nombre | Prioridad | PHUs | Tipo | Comprometida
+-- | -- | -- | -- | -- | --
+HU0011 | Generar reporte de incidencias abiertas en una rango de fechas específico | Media | 8 | Web | |
+
+
