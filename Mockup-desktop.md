@@ -19,5 +19,5 @@
 ### 7. Dashboard
 ![7-Dashboard](https://github.com/user-attachments/assets/f45288d3-5f9d-4d54-8f55-a10ea1a69ef7)
 
-### 8. Configuraciones
+### 8. Ajustes
 ![8-Settings](https://github.com/user-attachments/assets/5442be01-4630-43e1-aebf-7224e7e20a7e)
