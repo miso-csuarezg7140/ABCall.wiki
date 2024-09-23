@@ -1,4 +1,4 @@
-Ver
+Ver [prototipo de navegación](https://app.uizard.io/p/62ae5408) del producto
 
 ### 1. Bienvenida
 ![1-Welcome](https://github.com/user-attachments/assets/9f629d47-ed36-4233-8d38-be2a4c380354)
