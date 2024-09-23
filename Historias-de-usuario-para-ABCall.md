@@ -41,30 +41,37 @@ HU024 | Consultar FAQ | Como usuario móvil, quiero consultar una sección de pr
 Total Móvil: 47 PHUs
 
 Total PHUs: 136 PHUs
+
 ---
+
 ## HUs comprometidas
 
-Código | Nombre | Prioridad | PHUs | Tipo | Comprometida
---|--|--|--|--|--
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
-HU001 | Registro de clientes | Alta | 8 | Web | X
+| Código | Nombre | Prioridad | PHUs | Tipo | Comprometida |
+| --| -- | -- | -- | -- | -- |
+| HU001 | Registro de clientes | Alta | 8 | Web | X |
+| HU002 | Selección de un plan para la cuenta | Alta | 5 | Web | X |
+| HU003 | Registro de incidentes | Alta | 8 | Web | X |
+| HU004 | Consulta de estado de un incidente | Alta | 5 | Web | X |
+| HU005 | Consulta de tableros de control | Alta | 8 | Web | X |
+| HU006 | Consulta de indicadores | Alta | 5 | Web | X |
+| HU007 | Servicio de analítica predictiva en la gestión de un incidente | Alta | 5 | Web | X |
+| HU008 | Servicio de IA generativa | Alta | 8 | Web | X |
+| HU009 | Iniciar sesión con rol | Alta | 3 | Web | X |
+| HU010 | Cerrar sesión | Alta | 2 | Web | X |
+| HU014 | Gestionar una incidencia | Alta | 8 | Web | X |
+| HU015 | Crear incidentes | Alta | 8 | Web | X |
+| HU016 | Consultar detalles incidentes | Alta | 5 | Móvil | X |
+| HU017 | Consultar listado de incidentes | Alta | 8 | Móvil | X |
 
 ## Opcionales (nice to have)
 
-Código | Nombre | Prioridad | PHUs | Tipo | Comprometida
--- | -- | -- | -- | -- | --
-HU0011 | Generar reporte de incidencias abiertas en una rango de fechas específico | Media | 8 | Web | |
-
+| Código | Nombre | Prioridad | PHUs | Tipo | Comprometida |
+| -- | -- | -- | -- | -- | -- |
+| HU011 | Generar reporte de incidencias abiertas en una rango de fechas específico | Media | 8 | Web | |
+| HU012 | Generar reporte de incidencias solucionadas en un rango de fechas específico | Media | 8 | Web | |
+| HU013 | Generar reporte con indicadores por canal de distribución | Media | 8 | Web | |
+| HU018 | Configurar notificaciones | Media | 5 | Móvil | |
+| HU019 | Sugerir soluciones para incidente registrado | Media | 5 | Móvil | |
+| HU021 | Visualizar notificación de actualización de estado de un incidente | Media | 8 | Móvil | |
+| HU022 | Consultar FAQ | Media | 3 | Móvil | |
 
