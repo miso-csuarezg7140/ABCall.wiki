@@ -50,5 +50,5 @@
 #### Semana 7
 * [[Prototipo de navegación del producto Versión web | Prototipo-web]]
 * [[Prototipo de navegación del producto Versión mobile| Prototipo-mobile]]
-* [[Documento del proyecto - Entrega 7 | https://uniandes-my.sharepoint.com/:v:/g/personal/df_guerrerov1_uniandes_edu_co/EUvllv4743hAlCFPmX61xeMBY-jTubCZeRPaNUKXWlJHOw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bUfnsx]]
+* [[Documento del proyecto - Entrega 7 | https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/ERPYShYpsWlIgJOGR3TUb4ABaTZPlZItleYJZlKqb8n8rA?e=0UygSF]]
 * [[Video entrega 7 - 22/09/2024 | ]]
