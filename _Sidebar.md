@@ -50,4 +50,4 @@
 ***
 #### Semana 7
 * [[Prototipo de navegación del producto Versión web | Mockup-desktop]]
-* [[Prototipo de navegación del producto Versión mobile| https://app.uizard.io/p/62ae5408]]
+* [[Prototipo de navegación del producto Versión mobile| Mochups-mobile]]
