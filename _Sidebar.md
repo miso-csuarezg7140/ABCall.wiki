@@ -49,5 +49,5 @@
 
 ***
 #### Semana 7
-* [[Prototipo de navegación del producto Versión web | Mockup-desktop]]
-* [[Prototipo de navegación del producto Versión mobile| Mochups-mobile]]
+* [[Prototipo de navegación del producto Versión web | Mockups-desktop]]
+* [[Prototipo de navegación del producto Versión mobile| Mockups-mobile]]
