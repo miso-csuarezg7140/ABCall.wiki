@@ -1,12 +1,12 @@
-Ver [prototipo de navegación]( https://app.uizard.io/p/07973b12) del producto
+## ## Ver [prototipo de navegación]( https://app.uizard.io/p/07973b12) del producto
 
-### 1. Login
+### 1. Inicio de sesión
 ![1-Login](https://github.com/user-attachments/assets/c7f74253-b617-4a05-93bc-56b38710726f)
 
-### 2. Home
+### 2. Inicio
 ![2-Home](https://github.com/user-attachments/assets/ac51c4d8-2996-47b7-884c-aec87b807886)
 
-### 3. Search
+### 3. Buscar
 ![3-Search](https://github.com/user-attachments/assets/3ed88701-eaff-4d01-8a24-bb75d7450caf)
 
 ### 4. Chat
