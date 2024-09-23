@@ -22,14 +22,13 @@
 
 ***
 #### Semana 3
-* [[Historias de usuario|Historias-de-Usuario-para-ABCall]]
 * [[Definición de ambientes y frameworks | ambientes-frameworks]]
 * [[Documento del proyecto - Entrega 3 - 25/08/2024|https://uniandes-my.sharepoint.com/:b:/g/personal/f_payan_uniandes_edu_co/EfrQ2RybhIFGn0QlMfJHbd8BjiY31nROf3WaPHXFJ30IzQ?e=hMcavY]]
 * [[Video entrega 3 - 18/08/2024|https://uniandes.voicethread.com/myvoice/thread/28812754]]
 
 ***
 #### Semana 4
-* [[Historias de usuario - priorizadas|Historias-de-Usuario-Priorizadas-para-ABCall]]
+* [[Historias de usuario|Historias-de-Usuario-para-ABCall]]
 * [[Propuesta experimento de arquitectura # 1|Diseño-de-experimento-1]]
 * [[Propuesta experimento de arquitectura # 2|Diseño-de-experimento-2]]
 [[Documento del proyecto - Entrega 3 - 1/09/2024|https://uniandes-my.sharepoint.com/:b:/g/personal/f_payan_uniandes_edu_co/EUs6GjOPZkhJrGXyjBmugN4BCn11U1Saf1AE7X_yRqiCgg?e=pJMVHp]]
