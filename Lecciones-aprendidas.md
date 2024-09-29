@@ -1,4 +1,4 @@
-## Lecciones aprendidas
+## Lecciones aprendidas proyecto 1
 ### 1. Importancia de definir claramente los requisitos funcionales
 Desde el comienzo, el proyecto ABCall requirió una cuidadosa identificación de los requisitos funcionales, como el registro de incidentes, la consulta de estado, y los tableros de control. Definir claramente estos requisitos desde el principio ayuda a evitar malentendidos durante el desarrollo y asegura que todos los equipos trabajen hacia un objetivo común. El uso de épicas y features facilitó este proceso.
 ***
