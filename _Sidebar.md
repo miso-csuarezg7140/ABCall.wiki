@@ -52,3 +52,8 @@
 * [[Prototipo de navegación del producto Versión mobile| Prototipo-mobile]]
 * [[Documento del proyecto - Entrega 7 | https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/ERPYShYpsWlIgJOGR3TUb4ABaTZPlZItleYJZlKqb8n8rA?e=0UygSF]]
 * [[Video entrega 7 - 22/09/2024 | https://uniandes.voicethread.com/myvoice/thread/29081094/163800292]]
+
+***
+#### Semana 8
+* [[Documento del proyecto - Entrega 8 | ]]
+* [[Video entrega 7 - 22/09/2024 | ]]
