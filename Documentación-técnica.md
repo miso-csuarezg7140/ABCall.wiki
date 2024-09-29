@@ -1,5 +1,4 @@
-## Documentación técnica
-### 1. Especificaciones de Pantallas
+## 1. Especificaciones de Pantallas
 * Inicio de Sesión 
   * Requiere autenticación mediante correo electrónico y contraseña.
   * Validación de credenciales contra el backend.
@@ -32,18 +31,18 @@
 	
 * Planes
   * Comparación de los planes de suscripción con detalles de precios y servicios incluidos.
-***
-### 2. Arquitectura de Backend
+
+## 2. Arquitectura de Backend
 * Autenticación: Autenticación mediante tokens JWT para mantener sesiones activas y seguras.
 * API REST: Endpoints para la gestión de usuarios, incidentes, notificaciones, y estadísticas.
 * Almacenamiento: Base de datos relacional para los usuarios y no relacional para el historial de incidentes.
 * Seguridad: Uso de HTTPS y cifrado para la protección de datos sensibles.
-***
-### 3. Interacción y UX
+
+## 3. Interacción y UX
 * Responsividad: Diseño adaptado a diferentes tamaños de pantalla (desktop, móvil, tablet).
 * Flujo de usuario: Flujo sencillo y optimizado para la gestión rápida de incidentes, desde la creación hasta la resolución.
 * Accesibilidad: Cumplimiento de estándares de accesibilidad web (WCAG) para usuarios con discapacidades.
-***
-### 4. Tecnologías Usadas
+
+## 4. Tecnologías Usadas
 * Frontend: HTML5, CSS3, JavaScript y Angular.
 * Backend: Node.js, Express, bases de datos PostgreSQL.
