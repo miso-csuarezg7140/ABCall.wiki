@@ -55,8 +55,8 @@
 
 ***
 #### Semana 8
-* [[Lecciones aprendidas | Lecciones-aprendidas]]
 * [[Documentación técnica | Documentación-técnica]]
 * [[Guía de usuario | Guía-de-usuario]]
+* [[Lecciones aprendidas | Lecciones-aprendidas]]
 * [[Documento del proyecto - Entrega 8 | ]]
 * [[Video entrega 8 - 29/09/2024 | ]]
