@@ -59,4 +59,4 @@
 * [[Guía de usuario | Guía-de-usuario]]
 * [[Lecciones aprendidas | Lecciones-aprendidas]]
 * [[Documento del proyecto - Entrega 8 | https://uniandes-my.sharepoint.com/:b:/g/personal/df_guerrerov1_uniandes_edu_co/EXKp7ddJsLJGg_SET5x-hFoB30OWWJF4ZXdVmq4Ueq1xyg?e=JHPgkD]]
-* [[Video entrega 8 - 29/09/2024 | ]]
+* [[Video entrega 8 - 29/09/2024 | https://uniandes.voicethread.com/myvoice/thread/29153228/164013515]]
