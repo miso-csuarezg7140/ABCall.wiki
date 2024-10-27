@@ -9,7 +9,7 @@ Ver [prototipo de navegación]( https://app.uizard.io/p/07973b12) del producto
 ### 3. Registro usuario administrador
 ![2-1-Registro-usuario-administrador](https://github.com/user-attachments/assets/863b173d-15a5-48b5-bb53-52c60c622130)
 
-### 4. Planes
+### 4. Membresía (Planes)
 ![9-Planes](https://github.com/user-attachments/assets/2d8b4ffd-41fd-4eb7-a5bd-430bf2bab274)
 
 ### 5. Gestión empresas
