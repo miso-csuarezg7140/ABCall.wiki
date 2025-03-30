@@ -7,9 +7,9 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 
 Nombre | Ubicación (url/directorio) | Propósito
 -- | -- | --
-Proyecto-final-Frontend-Grupo18 | [Link]() | Desarrollo de la aplicación web del proyecto
-Proyecto-final-Backend-Grupo18 | [Link]() | Desarrollo de las funcionalidades backend del proyecto
-Proyecto-final-Mobile-Grupo18 | [Link]() | Desarrollo de la aplicación móvil del proyecto
+Proyecto-final-Frontend-Grupo23 | [Link]() | Desarrollo de la aplicación web del proyecto
+Proyecto-final-Backend-Grupo23 | [Link]() | Desarrollo de las funcionalidades backend del proyecto
+Proyecto-final-Mobile-Grupo23 | [Link]() | Desarrollo de la aplicación móvil del proyecto
 
 ***
 * ### Ramas
