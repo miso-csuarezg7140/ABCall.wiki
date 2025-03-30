@@ -8,7 +8,7 @@
 * [[Enunciado del proyecto|Enunciado-del-proyecto]]
 * [[Mapa de historias de usuario|Mapa-de-historias-de-usuario]]
 * [[Acta de constitución|https://uniandes-my.sharepoint.com/:b:/g/personal/f_payan_uniandes_edu_co/EbxtSCctc2xCsw17X7jZhlwBd6wLZdsjovG8oNl1B2kHEQ?e=wjaeTT]]
-* [[Tablero del proyecto|https://github.com/users/fanpay/projects/5/views/1]]
+* [[Tablero del proyecto|https://uniandes-team18a-proyecto-integrador.atlassian.net/jira/software/projects/SCRUM/boards/1?atlOrigin=eyJpIjoiZmQ1MTA5MWYzNTA3NDQ5ZDgyY2VkOTkyMDc0ODViZWMiLCJwIjoiaiJ9]]
 * [[Escenarios de calidad|https://github.com/fanpay/ABCall/wiki/Escenarios-de-calidad]]
 * [[Backlog de arquitectura|Backlog-de-arquitectura]]
 * [[Documento del proyecto - Entrega 1 - 11/08/2024|https://uniandes-my.sharepoint.com/shared?listurl=%2Fpersonal%2Ff%5Fpayan%5Funiandes%5Fedu%5Fco%2FDocuments&id=%2Fpersonal%2Ff%5Fpayan%5Funiandes%5Fedu%5Fco%2FDocuments%2FMISO%2F2024%2DC8%2FPF1%2FEntrega%20S1%2FEntrega%20S1%2Epdf&parent=%2Fpersonal%2Ff%5Fpayan%5Funiandes%5Fedu%5Fco%2FDocuments%2FMISO%2F2024%2DC8%2FPF1%2FEntrega%20S1]]
