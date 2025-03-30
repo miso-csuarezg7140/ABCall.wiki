@@ -13,5 +13,5 @@
 |--------|-------|
 | David Fernando Guerrero Vanegas| df.guerrerov1@uniandes.edu.co   |
 | Crhistian Mauricio Suárez Garnica|c.suarezg@uniandes.edu.co | 
-| Cristina Guapacha Montoya|m.guapacha@uniandes.edu.co | 
+| Milady Cristina Guapacha Montoya|m.guapacha@uniandes.edu.co | 
 
