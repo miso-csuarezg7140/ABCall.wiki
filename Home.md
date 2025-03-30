@@ -5,7 +5,7 @@
 
 ## Maestría en Ingeniería de Software
 
-* **`Grupo 18A`**
+* **`Grupo 23`**
 
 
 ## Integrantes:
@@ -13,4 +13,5 @@
 |--------|-------|
 | David Fernando Guerrero Vanegas| df.guerrerov1@uniandes.edu.co   |
 | Crhistian Mauricio Suárez Garnica|c.suarezg@uniandes.edu.co | 
+| Cristina Guapacha Montoya|m.guapacha@uniandes.edu.co | 
 
