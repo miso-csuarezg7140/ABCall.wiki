@@ -1,4 +1,4 @@
-El equipo de desarrollo se encuentra conformado por las personas que se mencionan en la siguiente tabla. Además, se define el Scrum Master y el Representante OP.
+El equipo de desarrollo se encuentra conformado por las personas que se mencionan en la siguiente tabla. Además, se define el Scrum Master y el Representante PO.
 
 ### Integrantes
 
@@ -6,10 +6,11 @@ El equipo de desarrollo se encuentra conformado por las personas que se menciona
 |-- | -- | :--: | :--: |
 |David Fernando Guerrero Vanegas| df.guerrerov1@uniandes.edu.co | |X|  
 |Crhistian Mauricio Suárez Garnica|c.suarezg@uniandes.edu.co |X| | 
+|Cristina Guapacha Montoya|m.guapacha@uniandes.edu.co | |X| 
 
 
 ### Tutor asignado
 
 |Tutor |Correo | 
 |-- | --|
-|Erick Julián Coral Crespo | ej.coral@uniandes.edu.co|
+|German Gonzalez Montero | g.gonzalez10@uniandes.edu.co|
